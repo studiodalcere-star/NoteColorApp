@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoteColor</string>
+    <string name="search_hint">Cerca nelle note...</string>
+    <string name="new_note">Nuova nota</string>
+    <string name="edit_note">Modifica nota</string>
+    <string name="save">Salva</string>
+    <string name="delete">Elimina</string>
+    <string name="export">Esporta</string>
+    <string name="cancel">Annulla</string>
+    <string name="title_hint">Titolo nota...</string>
+    <string name="body_hint">Scrivi la tua nota qui...</string>
+    <string name="delete_confirm">Vuoi eliminare questa nota?</string>
+    <string name="note_saved">Nota salvata!</string>
+    <string name="note_deleted">Nota eliminata</string>
+    <string name="empty_notes">Nessuna nota trovata</string>
+    <string name="export_all">Esporta tutto</string>
+    <string name="layout_toggle">Layout</string>
+    <string name="sort_newest">Recenti</string>
+    <string name="sort_oldest">Vecchie</string>
+    <string name="sort_az">A-Z</string>
+    <string name="sort_color">Colore</string>
+</resources>
